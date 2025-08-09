@@ -1,11 +1,25 @@
+<template>
+	<view>
+		<PerformanceMonitor />
+	</view>
+</template>
+
 <script>
+import PerformanceMonitor from './components/performance-monitor/performance-monitor.vue'
+
 export default {
-  onLaunch: function () {
-  },
-  onShow: function () {
-  },
-  onHide: function () {
-  }
+	components: {
+		PerformanceMonitor
+	},
+	onLaunch: function () {
+		console.log('App Launch')
+	},
+	onShow: function () {
+		console.log('App Show')
+	},
+	onHide: function () {
+		console.log('App Hide')
+	}
 }
 </script>
 

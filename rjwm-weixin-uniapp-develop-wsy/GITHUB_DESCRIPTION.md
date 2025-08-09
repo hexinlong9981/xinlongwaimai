@@ -1,8 +1,8 @@
-# 苍穹外卖 - 微信小程序端
+# 鑫龙外卖 - 微信小程序端
 
 ## 项目概述
 
-苍穹外卖是一个基于 `uni-app` 框架开发的微信小程序外卖点餐系统，为用户提供完整的在线点餐体验。该项目实现了从菜品浏览、购物车管理到订单提交的完整业务流程，支持实时多人协同点餐功能。
+鑫龙外卖是一个基于 `uni-app` 框架开发的微信小程序外卖点餐系统，为用户提供完整的在线点餐体验。该项目实现了从菜品浏览、购物车管理到订单提交的完整业务流程，支持实时多人协同点餐功能。
 
 ## 核心特性
 
@@ -150,8 +150,8 @@ export const baseUrl = 'https://your-api-domain.com'
 
 ## 相关项目
 
-- [苍穹外卖后台管理系统](https://github.com/your-company/sky-take-out-admin)
-- [苍穹外卖商家端小程序](https://github.com/your-company/sky-take-out-merchant)
+- [鑫龙外卖后台管理系统](https://github.com/your-company/sky-take-out-admin)
+- [鑫龙外卖商家端小程序](https://github.com/your-company/sky-take-out-merchant)
 
 ---
 <p align="center">

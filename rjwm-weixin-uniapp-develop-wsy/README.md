@@ -1,19 +1,10 @@
-# 苍穹外卖 - 小程序端
+# 鑫龙外卖 - 小程序端
 
 ![License](https://img.shields.io/badge/license-MIT-blue.svg)
 ![Platform](https://img.shields.io/badge/platform-uni%E2%80%93app-green.svg)
 ![Language](https://img.shields.io/badge/language-Vue.js-brightgreen.svg)
 
-这是一个基于 `uni-app` 开发的苍穹外卖微信小程序项目，实现了完整的外卖点餐流程。
-
-## 项目截图
-
-<p float="left">
-  <img src="./design/action.gif" width="24%" />
-  <img src="./design/index.png" width="24%" />
-  <img src="./design/dish.png" width="24%" />
-  <img src="./design/detail.png" width="24%" />
-</p>
+这是一个基于 `uni-app` 开发的鑫龙外卖微信小程序项目，实现了完整的外卖点餐流程。
 
 ## 技术栈
 
@@ -27,6 +18,7 @@
 ## 主要功能
 
 ### 用户功能
+
 - 微信授权登录
 - 扫描桌台二维码点餐
 - 实时同步多人购物车（WebSocket）
@@ -42,6 +34,7 @@
 - 订单备注
 
 ### 商家功能
+
 - 实时订单接收
 - 订单状态更新
 - 菜品管理
@@ -77,28 +70,32 @@ rjwm-weixin-uniapp-develop-wsy/
 ## 运行项目
 
 ### 环境准备
+
 1. 安装 [HBuilderX](https://www.dcloud.io/hbuilderx.html)
 2. 安装 [微信开发者工具](https://developers.weixin.qq.com/miniprogram/dev/devtools/download.html)
 
 ### 导入项目
+
 1. 在 HBuilderX 中，通过 `文件 -> 导入 -> 从本地目录导入` 选择本项目。
 
 ### 配置
+
 1. 在 `manifest.json` 文件中，配置您自己的微信小程序 AppID。
 2. 修改 `utils/request.js` 中的 `baseUrl` 为您的后端服务地址。
 3. 检查并更新 `pages/index/index.js` 中的测试参数（如 shopId、storeId、tableId）。
 
 ### 运行
+
 1. 在 HBuilderX 的菜单栏中，点击 `运行 -> 运行到小程序模拟器 -> 微信开发者工具`。
 2. 确保微信开发者工具的 "设置 -> 安全设置" 中的服务端口已开启。
 
 ## 安全注意事项
 
 1. 项目中包含测试用的硬编码参数，请在生产环境中替换为动态获取的值：
+
    - `shopId`: "f3deb"
    - `storeId`: "1282344676983062530"
    - `tableId`: "1282346960773238786"
-
 2. 确保后端API地址配置正确，不要在代码中硬编码生产环境的敏感信息。
 
 ## 部署说明

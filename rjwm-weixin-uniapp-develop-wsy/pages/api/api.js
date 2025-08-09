@@ -1,4 +1,5 @@
 import { request } from "../../utils/request.js"
+import { advancedRequest } from "../../utils/advancedRequest.js"
 
 // 开桌
 export const openTable = (params) =>
@@ -31,28 +32,34 @@ export const getMoreNorm = (params) =>
 		params,
 	})
 
-// 获取菜品分类列表	
+// 获取菜品分类列表
 export const getList = (params) =>
-	request({
+	advancedRequest({
 		url: `/user/dish/category`,
 		method: 'GET',
 		params,
+		cache: true,
+		retry: true
 	})
 
-// 获取菜品详情	
+// 获取菜品详情
 export const getDishDetail = (params) =>
-	request({
+	advancedRequest({
 		url: `/user/dish/setmealDishList/${params.setmealId}`,
 		method: 'GET',
 		params,
+		cache: true,
+		retry: true
 	})
 
 // 根据分类获取菜品列表
 export const getDishList = (params) =>
-	request({
+	advancedRequest({
 		url: `/user/dish/dishPageList/${params.categoryId}/${params.type}/${params.page}/${params.pageSize}`,
 		method: 'GET',
-		params
+		params,
+		cache: true,
+		retry: true
 	})
 
 // 加菜
@@ -90,10 +97,12 @@ export const payOrder = (params) =>
 
 // 用户登录
 export const userLogin = (params) => {
-	return request({
+	return advancedRequest({
 		url: '/user/user/login',
 		method: 'POST',
-		params
+		params,
+		retry: true,
+		retryCount: 5
 	})
 }
 

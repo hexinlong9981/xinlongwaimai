@@ -1,6 +1,6 @@
-# 苍穹外卖 - 管理后台
+# 鑫龙外卖 - 管理后台
 
-这是一个基于 `Vue 3`, `TypeScript` 和 `Element Plus` 的苍穹外卖管理后台项目。
+这是一个基于 `Vue 3`, `TypeScript` 和 `Element Plus` 的鑫龙外卖管理后台项目。
 
 ## 技术栈
 
